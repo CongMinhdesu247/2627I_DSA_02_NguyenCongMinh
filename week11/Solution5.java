@@ -1,5 +1,3 @@
-package 2627I_DSA_02_NguyenCongMinh.week11;
-
 import java.util.*;
 
 public class Solution5 {
